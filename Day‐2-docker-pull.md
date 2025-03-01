@@ -1,3 +1,3 @@
-1-Docker pull
+Docker Pull
 
-![docker pull](https://github.com/user-attachments/assets/752a151a-1b80-4a6c-9e35-f58dac3b1536)
+![docker pull](https://github.com/user-attachments/assets/1365e4b4-d443-4ccd-8bce-acbb6d52800e)
